@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareLink - Healthcare Support</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">CareLink AI</div>
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+    <main>
+        <div class="hero">
+            <h1>Healthcare Support & Volunteer Network</h1>
+            <p>Connecting patients with volunteers instantly using AI-driven matching.</p>
+        </div>
+        <div class="container">
+            <div class="form-card">
+                <h2>Get Support or Join Us</h2>
+                <form id="supportForm">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required >
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required >
+                    </div>
+                    <div class="input-group">
+                        <label for="role">I am a...</label>
+                        <select id="role">
+                            <option value="patient">Patient needing help</option>
+                            <option value="volunteer">Volunteer</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="message">How can we help?</label>
+                        <textarea id="message" rows="4" placeholder="Describe your needs or skills..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submitBtn">Submit Request</button>
+                    <div id="aiResponse" class="ai-feedback hidden">
+                        <div class="ai-header">
+                            <span>✨ AI Analysis</span>
+                        </div>
+                        <p id="aiSummary"></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <div class="chatbot-widget">
+        <div class="chat-window hidden" id="chatWindow">
+            <div class="chat-header">
+                <h3>Support Bot</h3>
+                <button id="closeChat">×</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">Hello! I'm your AI assistant. How can I help you today?</div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="userChatInput" placeholder="Type a message...">
+                <button id="sendChat">Send</button>
+            </div>
+        </div>
+        <button class="chat-toggle" id="toggleChat">💬</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
